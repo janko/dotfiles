@@ -1,6 +1,3 @@
-# rbenv
-eval "$(rbenv init -)"
-
 # zsh completion
 FPATH=/opt/homebrew/share/zsh/site-functions:$FPATH
 fpath=(/Users/janko/.docker/completions $fpath)
@@ -38,4 +35,9 @@ export RIPGREP_CONFIG_PATH="$HOME/.ripgreprc"
 # allow passing arguments to rake tasks inside square brackets
 alias rake="noglob rake"
 alias bundle="noglob bundle"
+
 export PATH="$HOME/.local/bin:$PATH"
+
+eval "$(mise activate zsh)"
+
+[[ $TERM_PROGRAM == rex ]] && export CLAUDE_CODE_FORCE_TERMINAL_IMAGES=1
