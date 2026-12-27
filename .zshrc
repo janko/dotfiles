@@ -26,10 +26,6 @@ eval "$(starship init zsh)"
 
 export HOMEBREW_NO_INSTALLED_DEPENDENTS_CHECK=1
 
-# allow passing arguments to rake tasks inside square brackets
-alias rake="noglob rake"
-alias bundle="noglob bundle"
-
 export PATH="$HOME/.local/bin:$PATH"
 
 eval "$(mise activate zsh)"
