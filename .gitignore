@@ -14,12 +14,6 @@ TODO.md
 .nvimrc
 Session.vim
 
-# Vimfiles (only for this repo)
-.vim/bundle/*
-.vim/pack/*
-.vim/.netrwhist
-.vim/flavors
-
 # rbenv
 .ruby-version
 

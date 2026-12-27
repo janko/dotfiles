@@ -34,7 +34,3 @@
 * `prefix + M` -- Opens `man` page in a split window
 * Lots of useful [tmux plugins](https://github.com/tmux-plugins) loaded with
   [tmux plugin manager](https://github.com/tmux-plugins/tpm)
-
-## Vim
-
-* Look for [yourself](/.vimrc) :smiley:
