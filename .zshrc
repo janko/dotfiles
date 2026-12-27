@@ -18,9 +18,6 @@ bindkey -e
 # https://stackoverflow.com/questions/52671926/rails-may-have-been-in-progress-in-another-thread-when-fork-was-called
 export OBJC_DISABLE_INITIALIZE_FORK_SAFETY=YES
 
-# jruby
-export PATH="/opt/homebrew/opt/openjdk/bin:$PATH"
-
 # https://github.com/starship/starship
 eval "$(starship init zsh)"
 
