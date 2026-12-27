@@ -77,7 +77,7 @@ Plug 'vim-test/vim-test'                  " run any kind of tests from Vim (RSpe
 " Misc {{{2
 Plug 'tpope/vim-characterize'             " `ga` displays more information about a character
 Plug 'bruno-/vim-husk'                    " emacs mappings for Vim's command line
-Plug 'bruno-/vim-man'                     " improved Man pages in Vim
+" Plug 'bruno-/vim-man'                     " improved Man pages in Vim
 Plug 'ekalinin/Dockerfile.vim'            " Dockerfile syntax
 Plug 'chrisbra/Colorizer'                 " show hex colors
 
@@ -297,7 +297,7 @@ nmap <leader>s :exec ":!~/bin/syntax_highlight " . expand("%")<cr>
 " Shortcut for generating rdoc
 nmap <leader>d :exec ":!rake rdoc"<cr>
 
-nmap <leader>c :exec ":!ctags -R"<cr>
+nmap <leader>c :exec ":!ripper-tags -R --exclude=node_modules"<cr>
 
 " ruby-xmpfilter
 let g:xmpfilter_cmd = "seeing_is_believing"

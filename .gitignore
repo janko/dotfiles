@@ -1,6 +1,6 @@
 # General
 .DS_Store
-/tags
+tags
 tmp/*
 .bundle
 *.pyc
@@ -20,9 +20,6 @@ Session.vim
 .vim/.netrwhist
 .vim/flavors
 
-# Docker
-docker-compose.yml
-
 # rbenv
 .ruby-version
 
@@ -34,3 +31,15 @@ docker-compose.yml
 
 # https://github.com/lukes/profiling
 profiling/
+
+# https://github.com/BurntSushi/ripgrep
+.rgignore
+
+# https://github.com/zed-industries/zed
+.zed/
+
+# https://github.com/anthropics/claude-code
+.claude/
+
+# https://github.com/oraios/serena
+.serena
