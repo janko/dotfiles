@@ -15,9 +15,6 @@ export PROMPT_EOL_MARK="" # remove percent sign on partial lines
 # use emacs keybinding
 bindkey -e
 
-# fzf
-export FZF_DEFAULT_COMMAND="rg --files -g '!node_modules/*'"
-
 # https://stackoverflow.com/questions/52671926/rails-may-have-been-in-progress-in-another-thread-when-fork-was-called
 export OBJC_DISABLE_INITIALIZE_FORK_SAFETY=YES
 
