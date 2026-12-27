@@ -26,11 +26,3 @@
   | `git rbc` | `git rebase --continue`                                                                  |
   | `git br`  | `git branch`                                                                             |
   | `git d`   | `git diff`                                                                               |
-
-## Tmux
-
-* `C-a` for prefix
-* Pretty colored prompt
-* `prefix + M` -- Opens `man` page in a split window
-* Lots of useful [tmux plugins](https://github.com/tmux-plugins) loaded with
-  [tmux plugin manager](https://github.com/tmux-plugins/tpm)
