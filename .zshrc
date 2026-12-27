@@ -26,8 +26,6 @@ eval "$(starship init zsh)"
 
 export HOMEBREW_NO_INSTALLED_DEPENDENTS_CHECK=1
 
-export RIPGREP_CONFIG_PATH="$HOME/.ripgreprc"
-
 # allow passing arguments to rake tasks inside square brackets
 alias rake="noglob rake"
 alias bundle="noglob bundle"
