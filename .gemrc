@@ -1,1 +1,2 @@
 gem: --no-document
+:cooldown: 7
