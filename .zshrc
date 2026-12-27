@@ -1,6 +1,5 @@
 # zsh completion
 FPATH=/opt/homebrew/share/zsh/site-functions:$FPATH
-fpath=(/Users/janko/.docker/completions $fpath)
 autoload -Uz compinit
 compinit
 
