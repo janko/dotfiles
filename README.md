@@ -9,16 +9,6 @@
 
 * Colored `ls`
 
-## Scripts
-
-* `bin/dive` -- opens a Ruby gem in your `$EDITOR`
-  - in Bundler projects acts like `bundle open`
-  - otherwise acts like [`gem open`](https://github.com/tpope/gem-browse).
-  - allows typing only first few letters of the gem name
-
-* `bin/run` -- runs a lot of types of files (Ruby, Python, C, C++, Lex, Tex,
-  Shell etc)
-
 ## Git
 
 * Git/[Hub](https://github.com/github/hub) completion
@@ -42,7 +32,6 @@
 * `C-a` for prefix
 * Pretty colored prompt
 * `prefix + M` -- Opens `man` page in a split window
-* `prefix + O` -- Opens a Ruby gem in a split window (using `bin/dive`)
 * Lots of useful [tmux plugins](https://github.com/tmux-plugins) loaded with
   [tmux plugin manager](https://github.com/tmux-plugins/tpm)
 

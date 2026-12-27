@@ -11,7 +11,6 @@ compinit
 setopt auto_cd
 cdpath=($HOME/Code $HOME)
 
-export PATH="$HOME/bin:$PATH"
 export EDITOR="zed"
 export GEM_EDITOR="zed"
 export BUNDLER_EDITOR="zed"
