@@ -1,0 +1,6 @@
+[
+  {
+    "label": "cloc",
+    "command": "cloc $ZED_WORKTREE_ROOT"
+  }
+]

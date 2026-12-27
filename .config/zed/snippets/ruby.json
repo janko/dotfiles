@@ -1,0 +1,22 @@
+{
+  "context": {
+    "prefix": "con",
+    "body": ["context \"$1\" do\n  $0\nend"],
+    "description": "Create an RSpec context block"
+  },
+  "describe": {
+    "prefix": "des",
+    "body": ["describe \"$1\" do\n  $0\nend"],
+    "description": "Create an RSpec describe block"
+  },
+  "it": {
+    "prefix": "it",
+    "body": ["it \"$1\" do\n  $0\nend"],
+    "description": "Create an RSpec example block"
+  },
+  "test": {
+    "prefix": "test",
+    "body": ["test \"$1\" do\n  $0\nend"],
+    "description": "Create an Active Support test block"
+  }
+}

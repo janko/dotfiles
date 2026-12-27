@@ -1,0 +1,27 @@
+[
+  {
+    "context": "Editor",
+    "bindings": {
+      "ctrl-a": "pane::AlternateFile",
+      "alt-n": "editor::SpawnNearestTask"
+    }
+  },
+  {
+    "context": "VimControl && !menu",
+    "bindings": {
+      "-": "project_panel::ToggleFocus"
+    }
+  },
+  {
+    "context": "ProjectPanel",
+    "bindings": {
+      "ctrl-c": "project_panel::CollapseAllEntries"
+    }
+  },
+  {
+    "context": "VimControl && vim_mode == normal",
+    "bindings": {
+      "g J": ["workspace::SendKeystrokes", "[ x [ x J $ % c i w { escape $ c i w } escape ^"]
+    }
+  }
+]
